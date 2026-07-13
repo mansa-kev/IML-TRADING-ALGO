@@ -1,0 +1,6 @@
+{
+  "name": "AI Creative Sandbox",
+  "description": "An interactive full-stack workspace featuring dynamic chat reasoning, a live-preview code sandbox, SVG creator, and a document composer powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
